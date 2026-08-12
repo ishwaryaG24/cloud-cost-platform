@@ -1,0 +1,18 @@
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+sqlalchemy==2.0.30
+python-dotenv==1.0.1
+pydantic==2.7.4
+apscheduler==3.10.4
+
+# Cloud provider SDKs for real-time cost sync (see routers/cloud_sync.py)
+boto3==1.34.144
+azure-mgmt-costmanagement==4.0.1
+azure-identity==1.16.1
+google-cloud-billing==1.13.1
+google-cloud-bigquery==3.25.0
+
+# Only needed if you switch DATABASE_URL to PostgreSQL (see README).
+# Uncomment the line below if you do:
+# psycopg2-binary==2.9.9
+

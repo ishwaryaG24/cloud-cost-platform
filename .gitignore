@@ -1,0 +1,5 @@
+.env
+gcp-service-account.json
+cloudcost.db
+__pycache__/
+venv/
